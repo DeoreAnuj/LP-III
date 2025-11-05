@@ -1,0 +1,43 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int n;
+    cout << "Enter n: ";
+    cin >> n;
+
+    int a = 0, b = 1;
+
+    if (n >= 1)
+        cout << a << " ";
+    if (n >= 2)
+        cout << b << " ";
+
+    for (int i = 3; i <= n; i++) {
+        int c = a + b;
+        cout << c << " ";
+        a = b;
+        b = c;
+    }
+
+    return 0;
+}
+
+
+Time Complexity Analysis
+
+The loop runs from 3 to n → performs constant-time work per iteration.
+
+Time Complexity = O(n)
+
+(Linear time)
+
+
+
+Space Complexity Analysis
+
+Only a few variables (a, b, c) are used, no extra array/stack.
+
+ Space Complexity = O(1)
+
+(Constant space)

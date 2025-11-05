@@ -1,0 +1,42 @@
+#include <iostream>
+using namespace std;
+
+int fibonacci(int n) {
+    if (n <= 1)
+        return n;  // Base cases: F(0)=0, F(1)=1
+    
+    return fibonacci(n - 1) + fibonacci(n - 2);
+}
+
+int main() {
+    int n;
+    cout << "Enter n: ";
+    cin >> n;
+
+    cout << "Fibonacci(" << n << ") = " << fibonacci(n) << endl;
+    return 0;
+}
+
+
+
+Time Complexity
+
+The recurrence for the recursive Fibonacci is:
+
+T(n) = T(n-1) + T(n-2) + O(1)
+
+
+This forms an exponential recursion tree.
+
+Time Complexity = O(2ⁿ)
+
+Because each call generates two more calls → exponential growth.
+
+
+Space Complexity
+
+Space usage comes from recursion stack depth.
+
+Maximum recursion depth = n
+
+Space Complexity = O(n)
